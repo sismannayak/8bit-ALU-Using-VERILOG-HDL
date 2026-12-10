@@ -1,6 +1,5 @@
 // ======================================================
 // 8-bit Arithmetic Logic Unit (ALU)
-// Author: Manjunath Bhaskar Hebbar
 // Description:
 // Performs arithmetic and logical operations
 // Generates Carry, Zero, Overflow, Negative flags
